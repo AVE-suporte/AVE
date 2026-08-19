@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>A.V.E - Assistente do Paciente</title>
+  <link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+  <header class="topo">
+    <h1>🏥 A.V.E - Assistente do Paciente</h1>
+    <button class="btn-acessibilidade">👁️ Acessibilidade</button>
+  </header>
+
+  <main class="conteudo" role="main">
+    <h2 id="saudacaoPaciente">Olá! 👋</h2>
+    <p>Como podemos ajudar você agora?</p>
+
+    <section class="acoes-paciente">
+      <button class="acao">💧 Pedir Água</button>
+      <button class="acao">🔔 Chamar Enfermeiro</button>
+      <button class="acao">🍲 Solicitar Comida</button>
+      <button class="acao">🚻 Solicitar Auxílio Banheiro</button>
+    </section>
+
+    <section class="pedidos">
+      <h3>🛎️ Pedidos Extras</h3>
+      <button class="acao">🛏️ Cobertor</button>
+      <button class="acao">🛌 Travesseiro</button>
+      <button class="acao">📺 Trocar Canal</button>
+      <button class="acao">💡 Ajustar Luz</button>
+    </section>
+
+    <section class="comunicacao">
+      <h3>📢 Comunicação</h3>
+      <button class="acao">🎤 Falar Mensagem</button>
+      <button class="acao">✍️ Escrever Mensagem</button>
+      <button class="acao">📹 Chamada de Vídeo</button>
+    </section>
+
+    <section class="status">
+      <h3>📋 Status do Atendimento</h3>
+      <p>🔔 Seu pedido de água foi enviado à equipe. A equipe já foi notificada.</p>
+      <p>⏳ Último atendimento: há 5 minutos</p>
+    </section>
+
+    <section class="agenda">
+      <h3>🗓️ Próximos Cuidados</h3>
+      <ul>
+        <li>💊 Medicação às 15:00</li>
+        <li>🩺 Exame de sangue às 16:30</li>
+        <li>👨‍👩‍👧 Visita familiar às 18:00</li>
+      </ul>
+    </section>
+
+    <section class="informacoes">
+      <h3>ℹ️ Informações</h3>
+      <ul>
+        <li>🛏️ Leito: 302</li>
+        <li>👩‍⚕️ Enfermeira Responsável: Maria</li>
+        <li>📞 Ramal de Ajuda: 1234</li>
+      </ul>
+    </section>
+
+    <section class="sos">
+      <button class="btn-sos">🚨 SOS URGENTE</button>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2025 - Projeto A.V.E | Assistente Virtual de Enfermagem</p>
+    <p>📞 Suporte Técnico: ramal 1234</p>
+  </footer>
+
+  <script>
+    const nomePaciente = localStorage.getItem("avePacienteNome");
+
+    if (nomePaciente) {
+      const primeiroNome = nomePaciente.split(" ")[0];
+      document.getElementById("saudacaoPaciente").textContent =
+        "Olá, " + primeiroNome + " 👋";
+    }
+  </script>
+</body>
+</html>

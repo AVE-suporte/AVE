@@ -1,0 +1,137 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(180deg, #f0f4f8 0%, #dbe9f4 100%);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  color: #002244;
+}
+
+.login-container {
+  width: 100%;
+  max-width: 460px;
+  text-align: center;
+  padding: 20px;
+}
+
+.login-container h1 {
+  margin-bottom: 5px;
+  font-size: 34px;
+  color: #003366;
+}
+
+.subtitulo {
+  margin-bottom: 25px;
+  color: #4d5d6c;
+  font-size: 17px;
+}
+
+.login-box {
+  background: #fff;
+  padding: 30px 25px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,.15);
+  text-align: center;
+}
+
+.login-box h2 {
+  color: #003366;
+  margin-bottom: 22px;
+}
+
+.tipo-acesso {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.btn-tipo {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  padding: 18px;
+  border-radius: 10px;
+  color: white;
+  text-decoration: none;
+  font-size: 18px;
+  font-weight: bold;
+  transition: transform .2s, opacity .2s;
+}
+
+.btn-tipo:hover {
+  transform: scale(1.02);
+  opacity: .92;
+}
+
+.btn-tipo.paciente {
+  background: #0077cc;
+}
+
+.btn-tipo.enfermeiro {
+  background: #087f5b;
+}
+
+.btn-tipo span {
+  display: inline-block;
+}
+
+.login-box form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  text-align: left;
+}
+
+.login-box label {
+  font-weight: 600;
+  font-size: 16px;
+  color: #003366;
+  margin-top: 3px;
+}
+
+.login-box input {
+  padding: 14px 12px;
+  font-size: 16px;
+  border-radius: 8px;
+  border: 1px solid #ccddee;
+  outline: none;
+}
+
+.login-box input:focus {
+  border-color: #0077cc;
+  box-shadow: 0 0 0 3px rgba(0,119,204,.2);
+}
+
+.btn-entrar {
+  display: block;
+  width: 100%;
+  background: #0077cc;
+  color: white;
+  border: none;
+  text-align: center;
+  font-size: 18px;
+  font-weight: bold;
+  padding: 14px;
+  border-radius: 8px;
+  cursor: pointer;
+  margin-top: 10px;
+}
+
+.enfermeiro-btn {
+  background: #087f5b;
+}
+
+.voltar {
+  display: inline-block;
+  margin-top: 18px;
+  color: #0077cc;
+  text-decoration: none;
+}

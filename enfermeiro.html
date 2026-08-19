@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>A.V.E - Painel do Enfermeiro</title>
+  <link rel="stylesheet" href="enfermeiro.css">
+</head>
+<body>
+  <header class="topo">
+    <h1>🏥 A.V.E - Painel do Enfermeiro</h1>
+    <div class="acoes-header">
+      <span class="status-online">🟢 Online</span>
+      <button class="btn-acessibilidade">👁️ Acessibilidade</button>
+    </div>
+  </header>
+
+  <main class="conteudo">
+    <section class="boas-vindas">
+      <h2>Olá, <span id="nomeEnfermeiro">Enfermeiro</span> 👩‍⚕️</h2>
+      <p>Acompanhe e gerencie as solicitações dos pacientes.</p>
+    </section>
+
+    <section class="resumo">
+      <div class="resumo-card pendentes">
+        <span class="resumo-icone">🔔</span>
+        <div><strong>3</strong><span>Solicitações Pendentes</span></div>
+      </div>
+
+      <div class="resumo-card urgentes">
+        <span class="resumo-icone">🚨</span>
+        <div><strong>1</strong><span>Solicitação Urgente</span></div>
+      </div>
+
+      <div class="resumo-card atendidas">
+        <span class="resumo-icone">✅</span>
+        <div><strong>8</strong><span>Atendimentos Hoje</span></div>
+      </div>
+    </section>
+
+    <section class="solicitacoes">
+      <div class="titulo-secao">
+        <div>
+          <h3>🔔 Solicitações Pendentes</h3>
+          <p>Pedidos enviados pelos pacientes dos leitos.</p>
+        </div>
+        <button class="btn-atualizar">🔄 Atualizar</button>
+      </div>
+
+      <article class="pedido urgente">
+        <div class="pedido-topo">
+          <div>
+            <span class="badge-urgente">🚨 URGENTE</span>
+            <h4>Leito 310 - Ana Souza</h4>
+          </div>
+          <span class="tempo">Há 1 minuto</span>
+        </div>
+
+        <div class="pedido-info">
+          <p><strong>Solicitação:</strong> 🚨 Chamar Enfermeiro</p>
+          <p><strong>Quarto:</strong> 310</p>
+          <p><strong>Paciente:</strong> Ana Souza</p>
+        </div>
+
+        <div class="acoes-pedido">
+          <button class="btn-atender">✓ Atender</button>
+          <button class="btn-visualizar">👁️ Visualizar</button>
+        </div>
+      </article>
+
+      <article class="pedido">
+        <div class="pedido-topo">
+          <div>
+            <span class="badge-normal">NORMAL</span>
+            <h4>Leito 302 - Carlos</h4>
+          </div>
+          <span class="tempo">Há 2 minutos</span>
+        </div>
+
+        <div class="pedido-info">
+          <p><strong>Solicitação:</strong> 💧 Pedir Água</p>
+          <p><strong>Quarto:</strong> 302</p>
+          <p><strong>Paciente:</strong> Carlos</p>
+        </div>
+
+        <div class="acoes-pedido">
+          <button class="btn-atender">✓ Atender</button>
+          <button class="btn-visualizar">👁️ Visualizar</button>
+        </div>
+      </article>
+
+      <article class="pedido">
+        <div class="pedido-topo">
+          <div>
+            <span class="badge-normal">NORMAL</span>
+            <h4>Leito 305 - João Silva</h4>
+          </div>
+          <span class="tempo">Há 5 minutos</span>
+        </div>
+
+        <div class="pedido-info">
+          <p><strong>Solicitação:</strong> 🚻 Solicitar Auxílio Banheiro</p>
+          <p><strong>Quarto:</strong> 305</p>
+          <p><strong>Paciente:</strong> João Silva</p>
+        </div>
+
+        <div class="acoes-pedido">
+          <button class="btn-atender">✓ Atender</button>
+          <button class="btn-visualizar">👁️ Visualizar</button>
+        </div>
+      </article>
+    </section>
+
+    <section class="recentes">
+      <h3>📋 Atendimentos Recentes</h3>
+
+      <div class="atendimento">
+        <div><strong>Leito 301 - Pedro</strong><p>🍲 Solicitar Comida</p></div>
+        <span class="concluido">✓ Concluído</span>
+      </div>
+
+      <div class="atendimento">
+        <div><strong>Leito 304 - Mariana</strong><p>🛏️ Solicitação de Cobertor</p></div>
+        <span class="concluido">✓ Concluído</span>
+      </div>
+
+      <div class="atendimento">
+        <div><strong>Leito 308 - Lucas</strong><p>🔔 Chamar Enfermeiro</p></div>
+        <span class="concluido">✓ Concluído</span>
+      </div>
+    </section>
+
+    <section class="informacoes">
+      <h3>👩‍⚕️ Informações do Plantão</h3>
+      <ul>
+        <li>👩‍⚕️ Enfermeiro Responsável: <strong id="nomeResponsavel">-</strong></li>
+        <li>🪪 CRM: <strong id="crmResponsavel">-</strong></li>
+        <li>🏥 Setor: Internação</li>
+        <li>🛏️ Leitos sob responsabilidade: 301 - 310</li>
+        <li>🕐 Plantão: 07:00 às 19:00</li>
+        <li>📞 Ramal de Ajuda: 1234</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2025 - Projeto A.V.E | Assistente Virtual de Enfermagem</p>
+    <p>📞 Suporte Técnico: ramal 1234</p>
+  </footer>
+
+  <script>
+    const nomeCompleto = localStorage.getItem("aveEnfermeiroNome");
+    const crm = localStorage.getItem("aveEnfermeiroCRM");
+
+    if (nomeCompleto) {
+      const primeiroNome = nomeCompleto.split(" ")[0];
+      document.getElementById("nomeEnfermeiro").textContent = primeiroNome;
+      document.getElementById("nomeResponsavel").textContent = primeiroNome;
+    }
+
+    if (crm) {
+      document.getElementById("crmResponsavel").textContent = crm;
+    }
+  </script>
+</body>
+</html>

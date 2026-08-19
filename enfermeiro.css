@@ -1,0 +1,437 @@
+/* ====== RESET ====== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* ====== GLOBAL ====== */
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: #f7f9fb;
+  color: #002244;
+  font-size: 18px;
+  line-height: 1.6;
+}
+
+/* ====== HEADER ====== */
+.topo {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  min-height: 80px;
+  background: #003366;
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  padding: 15px 25px;
+  z-index: 1000;
+  box-shadow: 0 3px 6px rgba(0, 0, 0, 0.25);
+}
+
+.topo h1 {
+  font-size: 22px;
+}
+
+.acoes-header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.status-online {
+  background: #087f5b;
+  color: white;
+  padding: 8px 12px;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: bold;
+}
+
+.btn-acessibilidade {
+  background: #00b0ff;
+  border: none;
+  color: white;
+  font-size: 18px;
+  padding: 10px 18px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.btn-acessibilidade:hover {
+  background: #0088cc;
+}
+
+/* ====== CONTEÚDO ====== */
+.conteudo {
+  margin-top: 100px;
+  padding: 20px;
+  max-width: 1000px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.boas-vindas h2 {
+  font-size: 28px;
+  margin-bottom: 5px;
+  color: #003366;
+}
+
+.boas-vindas p {
+  margin-bottom: 20px;
+  font-size: 20px;
+}
+
+/* ====== CARDS ====== */
+section {
+  background: white;
+  border-radius: 12px;
+  padding: 20px;
+  margin-bottom: 25px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+}
+
+section h3 {
+  font-size: 22px;
+  margin-bottom: 15px;
+  color: #003366;
+}
+
+/* ====== RESUMO ====== */
+.resumo {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 15px;
+  background: transparent;
+  box-shadow: none;
+  padding: 0;
+}
+
+.resumo-card {
+  background: white;
+  border-radius: 12px;
+  padding: 20px;
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+  border-left: 6px solid #0077cc;
+}
+
+.resumo-card.urgentes {
+  border-left-color: #d90429;
+}
+
+.resumo-card.atendidas {
+  border-left-color: #087f5b;
+}
+
+.resumo-icone {
+  font-size: 32px;
+}
+
+.resumo-card div {
+  display: flex;
+  flex-direction: column;
+}
+
+.resumo-card strong {
+  font-size: 30px;
+  color: #003366;
+}
+
+.resumo-card span:not(.resumo-icone) {
+  font-size: 16px;
+}
+
+/* ====== TÍTULO DA SEÇÃO ====== */
+.titulo-secao {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  margin-bottom: 20px;
+}
+
+.titulo-secao h3 {
+  margin-bottom: 3px;
+}
+
+.titulo-secao p {
+  font-size: 16px;
+  color: #4d5d6c;
+}
+
+.btn-atualizar {
+  background: #0077cc;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  padding: 12px 18px;
+  font-size: 17px;
+  cursor: pointer;
+}
+
+.btn-atualizar:hover {
+  background: #005fa3;
+}
+
+/* ====== PEDIDOS ====== */
+.pedido {
+  background: #f4f9fd;
+  border: 1px solid #d9e8f2;
+  border-left: 6px solid #0077cc;
+  border-radius: 10px;
+  padding: 18px;
+  margin-bottom: 15px;
+}
+
+.pedido.urgente {
+  border-left-color: #d90429;
+  background: #fff5f6;
+}
+
+.pedido:last-child {
+  margin-bottom: 0;
+}
+
+.pedido-topo {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 15px;
+  margin-bottom: 12px;
+}
+
+.pedido-topo h4 {
+  font-size: 21px;
+  color: #003366;
+  margin-top: 7px;
+}
+
+.tempo {
+  color: #5c6873;
+  font-size: 16px;
+  white-space: nowrap;
+}
+
+/* ====== BADGES ====== */
+.badge-normal,
+.badge-urgente {
+  display: inline-block;
+  padding: 4px 9px;
+  border-radius: 6px;
+  font-size: 13px;
+  font-weight: bold;
+}
+
+.badge-normal {
+  background: #dceeff;
+  color: #005fa3;
+}
+
+.badge-urgente {
+  background: #ffd9de;
+  color: #a8001d;
+}
+
+/* ====== INFORMAÇÕES DO PEDIDO ====== */
+.pedido-info {
+  background: white;
+  border-radius: 8px;
+  padding: 12px;
+  margin-bottom: 15px;
+}
+
+.pedido-info p {
+  margin-bottom: 5px;
+  font-size: 17px;
+}
+
+.pedido-info p:last-child {
+  margin-bottom: 0;
+}
+
+/* ====== AÇÕES DOS PEDIDOS ====== */
+.acoes-pedido {
+  display: flex;
+  gap: 10px;
+}
+
+.acoes-pedido button {
+  border: none;
+  border-radius: 8px;
+  padding: 12px 18px;
+  font-size: 17px;
+  cursor: pointer;
+  transition: transform 0.2s, background 0.2s;
+}
+
+.acoes-pedido button:hover {
+  transform: scale(1.03);
+}
+
+.btn-atender {
+  background: #087f5b;
+  color: white;
+}
+
+.btn-atender:hover {
+  background: #066b4d;
+}
+
+.btn-visualizar {
+  background: #0077cc;
+  color: white;
+}
+
+.btn-visualizar:hover {
+  background: #005fa3;
+}
+
+/* ====== ATENDIMENTOS RECENTES ====== */
+.atendimento {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+  padding: 14px;
+  background: #eef6ff;
+  border-left: 5px solid #087f5b;
+  border-radius: 8px;
+  margin-bottom: 10px;
+}
+
+.atendimento:last-child {
+  margin-bottom: 0;
+}
+
+.atendimento strong {
+  color: #003366;
+}
+
+.atendimento p {
+  font-size: 16px;
+}
+
+.concluido {
+  color: #087f5b;
+  font-weight: bold;
+  white-space: nowrap;
+}
+
+/* ====== INFORMAÇÕES ====== */
+.informacoes ul {
+  list-style: none;
+  padding: 0;
+}
+
+.informacoes li {
+  margin-bottom: 10px;
+  font-size: 18px;
+  padding: 8px;
+  background: #f4f9fd;
+  border-radius: 6px;
+}
+
+.informacoes li:last-child {
+  margin-bottom: 0;
+}
+
+/* ====== RODAPÉ ====== */
+footer {
+  background: #002244;
+  color: white;
+  text-align: center;
+  padding: 20px;
+  margin-top: 40px;
+  font-size: 16px;
+  box-shadow: 0 -3px 8px rgba(0, 0, 0, 0.2);
+}
+
+/* ====== RESPONSIVIDADE ====== */
+@media (max-width: 800px) {
+  .topo {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .topo h1 {
+    text-align: center;
+  }
+
+  .acoes-header {
+    justify-content: center;
+  }
+
+  .conteudo {
+    margin-top: 155px;
+  }
+
+  .resumo {
+    grid-template-columns: 1fr;
+  }
+
+  .titulo-secao,
+  .pedido-topo,
+  .atendimento {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .tempo,
+  .concluido {
+    white-space: normal;
+  }
+
+  .acoes-pedido {
+    flex-direction: column;
+  }
+
+  .acoes-pedido button {
+    width: 100%;
+  }
+}
+
+@media (max-width: 500px) {
+  body {
+    font-size: 16px;
+  }
+
+  .conteudo {
+    padding: 12px;
+  }
+
+  section {
+    padding: 15px;
+  }
+
+  .acoes-header {
+    flex-direction: column;
+  }
+
+  .btn-acessibilidade,
+  .status-online {
+    width: 100%;
+    text-align: center;
+  }
+}
+
+/* ====== BOTÃO DE SAÍDA ====== */
+.btn-sair {
+  background: #d90429;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  padding: 10px 14px;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+.btn-sair:hover {
+  background: #a8001d;
+}

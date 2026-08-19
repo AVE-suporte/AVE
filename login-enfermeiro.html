@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>A.V.E - Login do Enfermeiro</title>
+  <link rel="stylesheet" href="login.css">
+</head>
+<body>
+  <main class="login-container">
+    <h1>👩‍⚕️ Acesso do Enfermeiro</h1>
+    <p class="subtitulo">Informe seus dados profissionais</p>
+
+    <section class="login-box">
+      <form id="formEnfermeiro">
+        <label for="nomeEnfermeiro">Nome completo</label>
+        <input
+          type="text"
+          id="nomeEnfermeiro"
+          required
+          placeholder="Ex.: Maria Gabriela Aparecida Neves Manoel">
+
+        <label for="crm">CRM</label>
+        <input
+          type="text"
+          id="crm"
+          required
+          placeholder="Digite seu CRM">
+
+        <button type="submit" class="btn-entrar enfermeiro-btn">Entrar</button>
+      </form>
+
+      <a href="login.html" class="voltar">← Voltar</a>
+    </section>
+  </main>
+
+  <script>
+    document.getElementById("formEnfermeiro").addEventListener("submit", function(event) {
+      event.preventDefault();
+
+      const nome = document.getElementById("nomeEnfermeiro").value.trim();
+      const crm = document.getElementById("crm").value.trim();
+
+      if (!nome || !crm) return;
+
+      localStorage.setItem("aveEnfermeiroNome", nome);
+      localStorage.setItem("aveEnfermeiroCRM", crm);
+
+      window.location.href = "enfermeiro.html";
+    });
+  </script>
+</body>
+</html>
